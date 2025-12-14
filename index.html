@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo GitHub</title>
+
+    <!-- Estilo simples apenas para visualização -->
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            margin: 40px;
+        }
+
+        .container {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 600px;
+        }
+
+        h1 {
+            color: #0C54BE;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Meu primeiro projeto no GitHub 🚀</h1>
+
+        <p>
+            Este é um exemplo simples de arquivo <strong>index.html</strong>
+            usado para aprender Git e GitHub.
+        </p>
+
+        <ul>
+            <li>Estrutura básica do HTML</li>
+            <li>Arquivo versionado no Git</li>
+            <li>Publicação com GitHub Pages</li>
+        </ul>
+
+        <p>
+            Autor: Joelson Ferreira<br>
+            Data: <span id="data"></span>
+        </p>
+
+        <button onclick="mostrarMensagem()">
+            Clique aqui
+        </button>
+    </div>
+
+    <!-- JavaScript simples -->
+    <script>
+        function mostrarMensagem() {
+            alert("Projeto versionado com sucesso no GitHub! 🎉");
+        }
+
+        // Exibe a data atual
+        document.getElementById("data").textContent =
+            new Date().toLocaleDateString("pt-BR");
+    </script>
+
+</body>
+</html>
